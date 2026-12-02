@@ -1,6 +1,6 @@
 # GENERATED FILE — do not edit by hand.
 # Regenerate with:
-#   scripts/gen-merge-admission-caller.sh dc3008626f4b7da78bdf5e88da9c46fe2510f500 \[\"Merge\ admission\ trigger\"\,\"AI\ review\ label\ re-arm\"\,\"AI\ review\ lifecycle\ re-arm\"\,\"changelog\ contract\"\,\"generated\ artifacts\"\,\"immutable\ container\ candidate\"\,\"gate\ re-arm\"\,\"image\ build\ check\"\,\"quality-review\"\,\"test\"\] > .github/workflows/merge-admission-caller.yml
+#   scripts/gen-merge-admission-caller.sh dc84f04d8c4ea3b37249e5fec42f88b2e6a4424b \[\"Merge\ admission\ trigger\"\,\"AI\ review\ label\ re-arm\"\,\"AI\ review\ lifecycle\ re-arm\"\,\"changelog\ contract\"\,\"generated\ artifacts\"\,\"immutable\ container\ candidate\"\,\"gate\ re-arm\"\,\"image\ build\ check\"\,\"quality-review\"\,\"test\"\] > .github/workflows/merge-admission-caller.yml
 #
 # Thin caller for the immutable merge-admission producer in Verjson/.github
 # (ADR 0260 C10 (iv)). Completions of the listed workflows, the 15-minute sweep,
@@ -30,7 +30,7 @@ jobs:
       contents: read
       pull-requests: read
       statuses: read
-    uses: Verjson/.github/.github/workflows/merge-admission.yml@dc3008626f4b7da78bdf5e88da9c46fe2510f500
+    uses: Verjson/.github/.github/workflows/merge-admission.yml@dc84f04d8c4ea3b37249e5fec42f88b2e6a4424b
     secrets: inherit
     with:
       ai_review_environment: ai-review-app
